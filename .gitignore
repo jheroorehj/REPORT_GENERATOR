@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive Resources - All resources are user-specific
+# Users must prepare their own resource files
+resources/*
+!resources/.gitkeep
+!resources/README.md
+
+# Generated Files
+*.xlsx
+*.pdf
+학생별성취도분석_*/
+PDF_*/
+sample_data/
+create_sample_data.py
+create_sample_boxplot_guide.py
+create_placeholder_images.py
+
+# Logs
+*.log
